@@ -43,6 +43,7 @@
 - 사용 기술: `Python`, `Flask`, `MySQL`
 - 역할: 백엔드 개발 담당
 - 핵심 기여: 실시간 운동 횟수 측정 API와 사용자 활동 기능 구현, 프론트엔드와 API 구조를 사전 정의해 병렬 개발 방식으로 협업 조정
+- 링크: [GitHub](https://github.com/yoonwootak/MUSIM.CO)
 
 ## 문제 해결 포인트
 
